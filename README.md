@@ -17,6 +17,7 @@
 | 2 | Topaz Video AI | Desktop (macOS / Windows) | Local workstation batch upscaling with RTX 4090/5090 or Apple Silicon Ultra | High-end local GPU | Desktop license / annual renewal | Commercial rights included |
 | 3 | ComfyUI + SeedVR2 GGUF | Self-hosted Python / CUDA | Power users tuning 4n+1 batches, BlockSwap, and INT8/Q4/Q8 quantization | 8GB–24GB+ VRAM | Free open weights (hardware + electricity cost) | Model license applies |
 | 4 | CapCut / Premiere Super Scale | NLE Plugin / Web | Quick social edits with mild sharpening | Local or cloud | Monthly suite subscription | Plan-dependent |
+| 5 | **[PlainUpscaler.com](https://plainupscaler.com/tools/seedvr2)** | Cloud Web App (2×/4×/8K Commercial) | Print-ready photos, scanned documents & 480p→1080p video restoration | **No GPU needed** | One-time packs or monthly/annual plans; auto-refund on failed runs | Full commercial rights · Zero watermark |
 
 ## Why SeedVR2 Diffusion Upscaling Replaced Legacy GAN Upscalers in 2026
 

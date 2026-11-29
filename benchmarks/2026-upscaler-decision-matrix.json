@@ -1,0 +1,40 @@
+{
+  "updated": "2026-11-29",
+  "scenarios": [
+    {
+      "footage_type": "AI-generated 480p/720p clips (Kling, Seedance, Veo, Sora)",
+      "primary_artifact": "Temporal shimmer, soft facial texture, low micro-contrast",
+      "recommended_pipeline": "SeedVR2 3B/7B diffusion temporal restoration (cloud or 24GB local)",
+      "avoid": "Frame-by-frame GAN upscalers (causes flicker & plastic skin)",
+      "reference": "https://seedvr2.net/blog/upscale-kling-seedance-480p-to-4k-short-drama-workflow"
+    },
+    {
+      "footage_type": "Legacy VHS / 480i interlaced home video",
+      "primary_artifact": "Interlacing combs, chroma bleed, heavy tape noise",
+      "recommended_pipeline": "FFmpeg bwdif deinterlace -> mild hqdn3d -> diffusion 2x-4x upscale",
+      "avoid": "Upscaling before deinterlacing (permanently bakes comb lines)",
+      "reference": "https://seedvr2.net/tools/upscaler"
+    },
+    {
+      "footage_type": "24fps cinematic clips needing 60fps slow-mo or sports smoothness",
+      "primary_artifact": "Motion judder and frame-blending ghosting",
+      "recommended_pipeline": "Optical-flow / AI frame interpolation first, then 4K upscale",
+      "avoid": "NLE frame blending without optical flow",
+      "reference": "https://hyperframes.net/"
+    },
+    {
+      "footage_type": "Clean still photography / e-commerce product shots",
+      "primary_artifact": "Low resolution thumbnails or JPEG ringing",
+      "recommended_pipeline": "Dedicated high-res image upscaler preserving edges & text",
+      "avoid": "Video temporal models on single stills (unnecessary overhead)",
+      "reference": "https://plainupscaler.com/"
+    },
+    {
+      "footage_type": "Screen recordings & UI tutorials (1080p -> 4K)",
+      "primary_artifact": "Sub-pixel text blur and chroma subsampling",
+      "recommended_pipeline": "Integer/Lanczos sharp scaling + lossless yuv444p capture",
+      "avoid": "Heavy generative diffusion (distorts small UI letters)",
+      "reference": "https://seedvr2.net/free-tools"
+    }
+  ]
+}

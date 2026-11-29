@@ -3,6 +3,12 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 > Updated November 2026 · Objective comparison of cloud no-GPU 4K video upscalers, desktop renderers, open-source diffusion upscalers (SeedVR2 3B/7B & GGUF), and zero-upload browser video utilities.
 
+
+## Ready-to-Use Engineering Recipes & Benchmarks (Updated 2026-11-29)
+
+- **[FFmpeg Pre-Flight & 4K Restoration Recipes](recipes/ffmpeg-preflight-and-4k-restoration.md)** — Copy-pasteable `ffprobe` / `ffmpeg` commands for VFR→CFR normalization, Rec.709 color lock, lossless trimming, and 4K BPP delivery.
+- **[2026 Upscaler Decision Matrix (Markdown](benchmarks/2026-upscaler-decision-matrix.md) · [JSON)](benchmarks/2026-upscaler-decision-matrix.json)** — Pipeline selector by source footage type (AI short dramas, VHS, 24→60fps, stills, UI recordings).
+
 ## Quick Verdict: Best AI Video Upscalers in 2026
 
 | Rank | Tool | Deployment | Best For | GPU Required? | Pricing Model | Commercial Rights & Watermark |

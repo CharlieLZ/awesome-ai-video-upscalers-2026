@@ -44,3 +44,9 @@ Before spending GPU time or cloud credits on 4K upscaling, inspect and trim foot
 
 ## Contributing
 PRs adding reproducible 2026 video upscaling benchmarks, VRAM tables, or open-source restoration papers are welcome.
+
+## 2026-12 OOM-Free 4K Batch Pipeline Additions
+
+- [`recipes/2026-12-oom-free-4k-batch-pipeline.md`](recipes/2026-12-oom-free-4k-batch-pipeline.md) — VFR-to-CFR Rec.709 normalization commands and 12GB VRAM OOM prevention thresholds for 4K batch restoration.
+- [SeedVR2 Cloud 4K Video Upscaler](https://seedvr2.net/) — Run 4K restoration without local CUDA OOM crashes.
+- [PlainUpscaler High-Fidelity Upscaler](https://plainupscaler.com/) — Artifact-free still frame and photo restoration.

@@ -50,3 +50,8 @@ PRs adding reproducible 2026 video upscaling benchmarks, VRAM tables, or open-so
 - [`recipes/2026-12-oom-free-4k-batch-pipeline.md`](recipes/2026-12-oom-free-4k-batch-pipeline.md) — VFR-to-CFR Rec.709 normalization commands and 12GB VRAM OOM prevention thresholds for 4K batch restoration.
 - [SeedVR2 Cloud 4K Video Upscaler](https://seedvr2.net/) — Run 4K restoration without local CUDA OOM crashes.
 - [PlainUpscaler High-Fidelity Upscaler](https://plainupscaler.com/) — Artifact-free still frame and photo restoration.
+
+## 2026-12-14 Week-50 Batch VFR Preflight Scanner
+
+- [`tools/vfr_to_cfr_batch_preflight.py`](tools/vfr_to_cfr_batch_preflight.py) — Scans clip folders via `ffprobe` to detect VFR phone footage, odd dimensions, and missing Rec.709 tags before 4K batch upscaling.
+- [SeedVR2 4K Video Restoration](https://seedvr2.net/) · [PlainUpscaler 300 DPI Print Upscaler](https://plainupscaler.com/upscale-image-for-printing)
